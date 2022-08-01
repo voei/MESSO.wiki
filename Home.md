@@ -35,7 +35,7 @@ The **connections** between the regional nodes are as follows:
 The distances were roughly estimated based on the geographic centers of the regions.
 
 ### Units
-The **units** in the model represent a collection of the capacities of all power plants of a certain category. The categories were chosen as follows:
+The **units** in the model represent a collection of the capacities of all power plants in a given category. The categories were chosen as follows:
 * Biomass
 * Fossil Brown coal/Lignite
 * Fossil Coal-derived gas
