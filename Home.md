@@ -18,8 +18,8 @@ There are five **nodes** representing the following regions:
 
 For each _regional node_, there is a corresponding _emissions node_ that represents the emissions of the respective region in tons of CO<sub>2</sub>. 
 
-Furthermore, there is a general node for fuel, which provides unlimited fuel for almost all units. Only the fuel price differs between different units.
-The only exception are water reservoirs. These are modeled with a node that has its own state and inflow. More about that in ...
+Furthermore, there is a general node for _fuel_, which provides unlimited fuel for almost all units. Only the fuel price differs between different units.
+The only exception for fuel are _water reservoirs_. These are modeled with a node that has its own state and inflow. More about that in ...
 
 ### Connections
 The **connections** between the regional nodes are as follows:
