@@ -1,5 +1,3 @@
-# MESSO Wiki
-
 ## Introduction
 This wiki contains explanations of the parameters and functionalities used in the currently implemented energy system. In addition, the main sources of the model parameters are mentioned and motivated.
 
