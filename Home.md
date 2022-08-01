@@ -1,9 +1,9 @@
 # MESSO Wiki
 
 ## Introduction
-This wiki contains explanations of the parameters and functionalities used in the currently implemented energy system. In addition, the sources used are mentioned and motivated.
+This wiki contains explanations of the parameters and functionalities used in the currently implemented energy system. In addition, the main sources of the model parameters are mentioned and motivated.
 
-SpineOpt uses several basic building blocks. Thereby we distinguish between _model object classes_ and _system object classes_. In the following, we first introduce the system object classes of our model, which consist of _nodes_ (balancing energy flows), _connections_ (transport flows between nodes), _units_ (power plants) and _commodities_ (e.g. electricity, water, etc.).
+SpineOpt uses several basic building blocks. Thereby we distinguish between _model object classes_ and _system object classes_. In the following, we first introduce the system object classes of our model, which consist of _nodes_ (balancing energy flows), _connections_ (transport flows between nodes), _units_ (e.g. power plants) and _commodities_ (e.g. electricity, water, etc.).
 
 ## Energy System Model
 ### Nodes
@@ -15,6 +15,10 @@ The model currently consists of five **nodes** representing the following region
 * **SWE**: Sweden
 
 For each _regional node_, there is a corresponding _emissions node_ that represents the emissions of the respective region in tons of CO<sub>2</sub>. 
+
+Furthermore, there is a general node for fuel, which provides unlimited fuel for almost all units. Only the fuel price differs between different units.
+
+The only exception are water reservoirs (currently implemented only for Norway and Sweden). These are modeled with a node that has its own state and inflow (in the form of a negative demand).
 
 ### Connections
 The **connections** between the regional nodes are as follows:
