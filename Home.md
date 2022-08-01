@@ -7,8 +7,9 @@ SpineOpt uses several basic building blocks. Thereby we distinguish between _mod
 
 ## Energy System
 The energy system consists of the following _system object classes_.
+
 ### Nodes
-The model currently consists of five **nodes** representing the following regions:
+There are five **nodes** representing the following regions:
 * **BAL**: the Baltic countries, including Estonia, Latvia and Lithuania
 * **DEN**: Denmark
 * **FIN**: Finland
@@ -18,8 +19,7 @@ The model currently consists of five **nodes** representing the following region
 For each _regional node_, there is a corresponding _emissions node_ that represents the emissions of the respective region in tons of CO<sub>2</sub>. 
 
 Furthermore, there is a general node for fuel, which provides unlimited fuel for almost all units. Only the fuel price differs between different units.
-
-The only exception are water reservoirs (currently implemented only for Norway and Sweden). These are modeled with a node that has its own state and inflow (in the form of a negative demand).
+The only exception are water reservoirs. These are modeled with a node that has its own state and inflow. More about that in ...
 
 ### Connections
 The **connections** between the regional nodes are as follows:
