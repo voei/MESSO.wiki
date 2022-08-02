@@ -24,7 +24,13 @@ _Note:_ also contains separate sheets for hydro reservoirs and carbon tax.
 [EASAC](https://easac.eu/fileadmin/PDF_s/reports_statements/Study.pdf) (oil shale).
 
 ## Water Reservoirs
-`\hydro_inflow.xlsx`: weekly data (averaged to hourly) on the energy equivalence of inflow of water to water reservoirs.
+`\hydro_inflow.xlsx`: Weekly data (averaged on an hourly basis) on the energy equivalent of water inflow to reservoirs.
+
+Water reservoirs are modeled differently in our model than other generation technologies. The reservoirs are represented as nodes that have a state. This state corresponds to a certain amount of energy, which is ultimately the amount of water in all reservoirs. This state is fixed at the beginning and end of the model period, using real values as a reference. The inflow of water to the reservoirs is implemented as negative demand.
+
+**Sources**: [Reservoir inflow Norway](https://www.researchgate.net/publication/222532951_Why_has_the_Nordic_electricity_market_worked_so_well),
+[Reservoir inflow Sweden](https://www.energiforetagen.se/globalassets/energiforetagen/statistik/kraftlaget/power-situation-sweden-weekly-report.pdf),
+[Reservoir levels](https://www.nordpoolgroup.com/en/Market-data1/Power-system-data/hydro-reservoir1/NO/Hourly/?view=table).
 
 ## General Model Parameters
 `\model_parameters.xlsx`: general model parameters (model duration, resolution, etc.) and transmission data.
