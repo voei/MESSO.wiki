@@ -6,7 +6,9 @@ All of the data used by the model is in the folder `model-data`. It contains the
 **Source**: [ENTSO-E](https://transparency.entsoe.eu/).
 
 ## Renewable energy
-`\global-energy-gis`: renewable energy data for 2018, created using [GlobalEnergyGIS.jl](https://github.com/niclasmattsson/GlobalEnergyGIS). The model currently uses hourly data on _solar_, _offshore_ and _onshore wind availability_ (%) as well as monthly data on _run-of-the-river hydroelectricity_ (MWh).
+`\global-energy-gis`: renewable energy data for 2018, created using [GlobalEnergyGIS.jl](https://github.com/niclasmattsson/GlobalEnergyGIS). 
+
+The model currently uses hourly data on _solar_, _offshore_ and _onshore wind availability_ (%) as well as monthly data on _run-of-the-river hydroelectricity_ (MWh).
 
 ## Capacities
 `\all_capacities.xlsx`: total capacities (MW) of all power plants in given categories for each region.
@@ -24,7 +26,7 @@ _Note:_ also contains separate sheets for hydro reservoirs and carbon tax.
 [EASAC](https://easac.eu/fileadmin/PDF_s/reports_statements/Study.pdf) (oil shale).
 
 ## Water Reservoirs
-`\hydro_inflow.xlsx`: Weekly data (averaged on an hourly basis) on the energy equivalent of water inflow to reservoirs.
+`\hydro_inflow.xlsx`: weekly data (averaged on an hourly basis) on the energy equivalent of water inflow to reservoirs.
 
 Water reservoirs are modeled differently in our model than other generation technologies. The reservoirs are represented as nodes that have a state. This state corresponds to a certain amount of energy, which is ultimately the amount of water in all reservoirs. This state is fixed at the beginning and end of the model period, using real values as a reference. The inflow of water to the reservoirs is implemented as negative demand.
 
@@ -33,4 +35,6 @@ Water reservoirs are modeled differently in our model than other generation tech
 [Reservoir levels](https://www.nordpoolgroup.com/en/Market-data1/Power-system-data/hydro-reservoir1/NO/Hourly/?view=table).
 
 ## General Model Parameters
-`\model_parameters.xlsx`: general model parameters (model duration, resolution, etc.) and transmission data.
+`\model_parameters.xlsx`: general model parameters (model duration, temporal resolution, etc.) and transmission data.
+
+The model duration is currently set to one year (2018). The temporal resolution is one hour. The rolling duration (`roll_forward`) is set to one year.
