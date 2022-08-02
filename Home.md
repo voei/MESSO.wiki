@@ -8,4 +8,6 @@ The repository has the following folder structure:
 
 The focus of this wiki lies mainly on the data in `model-data`. The structure of the data as well as the respective sources are explained in [[Model Data]].
 
-SpineOpt uses several basic building blocks. Thereby, we distinguish between _model object classes_ and _system object classes_. In the following, we first introduce the _system object classes_ of our model, which consist of _nodes_ (balancing energy flows), _connections_ (transport flows between nodes), _units_ (e.g. power plants) and _commodities_ (e.g. electricity, water, etc.).
+SpineOpt uses several basic building blocks. We distinguish between _model object classes_ and _system object classes_. The _model object classes_ are mostly general model parameters (model duration, temporal resolution, etc.) as well as parameters regarding investment optimization. They are roughly explained in [[General Model Parameters | Model Data#General Model Parameters]].
+
+The _system object classes_ of our model consist of _nodes_ (balancing energy flows), _connections_ (transport flows between nodes), _units_ (e.g. power plants) and _commodities_ (e.g. electricity, water, etc.). They are explained in [[Energy System]].
