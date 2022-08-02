@@ -26,6 +26,8 @@ The **connections** between the regional nodes are as follows:
 
 The distances were roughly estimated based on the geographic centers of the regions.
 
+![layout_connections-1](https://user-images.githubusercontent.com/57968419/182362478-7d1a4b97-3b6c-43ef-b08c-87f6bf26cf1d.jpg)
+
 ## Units
 The **units** in the model represent a collection of the capacities of all power plants in a given category. The categories were chosen as follows:
 * Biomass
@@ -48,6 +50,8 @@ The **units** in the model represent a collection of the capacities of all power
 * Waste
 * Wind Offshore
 * Wind Onshore
+
+![layout_units-1](https://user-images.githubusercontent.com/57968419/182362484-2b6c84bc-dede-4b9d-94fe-ac6866b5f76e.jpg)
 
 ## Commodities
 The **commodities** in the model are _electricity_, _fuel_ and _water_. However, they are currently not being used. Commodities are usually employed as a tradable good for energy flows. Accordingly, one should divide fuel more precisely into oil, gas, etc., if the use of these is required.
