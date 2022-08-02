@@ -10,6 +10,8 @@ All of the data used by the model is in the folder `model-data`. It contains the
 
 The model currently uses hourly data on _solar_, _offshore_ and _onshore wind availability_ (%) as well as monthly data on _run-of-the-river hydroelectricity_ (MWh).
 
+_Note:_ It is currently not possible to implement renewable energy targets as a share of the demand, only as an absolute value (see [here](https://spine-project.github.io/SpineOpt.jl/latest/advanced_concepts/cumulated_flow_restrictions/#Limiting-the-cumulated-flow-of-a-unit-group-by-a-share-of-the-demand)). Therefore, there are currently no renewable energy targets implemented.
+
 ## Capacities
 `\all_capacities.xlsx`: total capacities (MW) of all power plants in given categories for each region.
 
