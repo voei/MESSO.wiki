@@ -18,7 +18,7 @@ _Note:_ also contains separate sheets for hydro reservoirs and carbon tax.\
 **Additional sources**: [Aalto University](https://acris.aalto.fi/ws/portalfiles/portal/42817962/Kan_The_Cost.1_s2.0_S0360544220301225_main.pdf) (additional data),
 [IPCC](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_chapter7.pdf) (emissions, see page 539),
 [Lappeenranta University](https://lutpub.lut.fi/bitstream/handle/10024/39685/isbn9789522145888.pdf;jsessionid=48E53C895029A442001B7F380BCC51BB?sequence=1) (peat), [EASAC](https://easac.eu/fileadmin/PDF_s/reports_statements/Study.pdf) (oil shale).
-* `\hydro_inflow.xlsx`: 
-* `\model_parameters.xlsx`: 
+* `\hydro_inflow.xlsx`: weekly data (averaged to hourly) on the energy equivalence of inflow of water to water reservoirs. More info here.
+* `\model_parameters.xlsx`: general model parameters (model duration, resolution, etc.) and transmission data.
 
 SpineOpt uses several basic building blocks. Thereby, we distinguish between _model object classes_ and _system object classes_. In the following, we first introduce the _system object classes_ of our model, which consist of _nodes_ (balancing energy flows), _connections_ (transport flows between nodes), _units_ (e.g. power plants) and _commodities_ (e.g. electricity, water, etc.).
