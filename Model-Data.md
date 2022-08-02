@@ -5,7 +5,7 @@ All of the data used by the model is in the folder `model-data`. It contains the
 
 **Source**: [ENTSO-E](https://transparency.entsoe.eu/).
 
-## Renewable energy
+## Renewable Energy
 `\global-energy-gis`: renewable energy data for 2018, created using [GlobalEnergyGIS.jl](https://github.com/niclasmattsson/GlobalEnergyGIS). 
 
 The model currently uses hourly data on _solar_, _offshore_ and _onshore wind availability_ (%) as well as monthly data on _run-of-the-river hydroelectricity_ (MWh).
