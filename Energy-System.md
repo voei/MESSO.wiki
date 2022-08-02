@@ -1,6 +1,6 @@
 The energy system consists of the following _system object classes_.
 
-### Nodes
+## Nodes
 There are five **nodes** representing the following regions:
 * **BAL**: the Baltic countries, including Estonia, Latvia and Lithuania
 * **DEN**: Denmark
@@ -13,7 +13,7 @@ For each _regional node_, there is a corresponding _emissions node_ that represe
 Furthermore, there is a general node for _fuel_, which provides unlimited fuel for almost all units, although the fuel price differs between different units.
 The only exception for fuel are _water reservoirs_. These are modeled with a node that has its own state and inflow. More about that in ...
 
-### Connections
+## Connections
 The **connections** between the regional nodes are as follows:
 * BAL - DEN: 1095 km
 * BAL - FIN: 695 km
@@ -26,7 +26,7 @@ The **connections** between the regional nodes are as follows:
 
 The distances were roughly estimated based on the geographic centers of the regions.
 
-### Units
+## Units
 The **units** in the model represent a collection of the capacities of all power plants in a given category. The categories were chosen as follows:
 * Biomass
 * Fossil Brown coal/Lignite
@@ -49,5 +49,5 @@ The **units** in the model represent a collection of the capacities of all power
 * Wind Offshore
 * Wind Onshore
 
-### Commodities
+## Commodities
 The **commodities** in the model are _electricity_, _fuel_ and _water_. However, they are currently not being used. Commodities are usually employed as a tradable good for energy flows. Accordingly, one should divide fuel more precisely into oil, gas, etc., if the use of these is required.
