@@ -1,5 +1,18 @@
 This page contains a few helpful notes as well as several approaches to improve and extend the model in the future.
 
+## Missing Parameters
+
+* Ramping: 
+[`ramp_down_limit`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#ramp_down_limit), 
+[`ramp_up_limit`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#ramp_up_limit), 
+[`ramp_down_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#ramp_down_cost), 
+[`ramp_up_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#ramp_up_cost)
+* Shut-down and start-up costs: 
+[`shut_down_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#shut_down_cost), 
+[`start_up_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#start_up_cost)
+* Renewable energy targets: [min_total_cumulated_unit_flow_to_node](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#min_total_cumulated_unit_flow_to_node) (also see [object groups](https://github.com/18ceb1307eac41c283ccb6c8ab161c07#ad0d5161c72a4e188b93679955143365)) \
+_Note:_ It’s currently not possible to implement renewable energy targets as a share of the demand, only as an absolute value (see [here](https://spine-project.github.io/SpineOpt.jl/latest/advanced_concepts/cumulated_flow_restrictions/#Limiting-the-cumulated-flow-of-a-unit-group-by-a-share-of-the-demand)).
+
 ## Investment Optimization
 
 ## Working with Hydro
