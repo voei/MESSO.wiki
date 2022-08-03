@@ -27,3 +27,8 @@ An important note when working with **water reservoirs** is that the `fix_node_s
 (_Note:_ this might lead to infeasibility, so set them to sensible values.)
 
 Furthermore, **pumped-storage hydroelectricity** is currently implemented very inaccurately, since full capacity is available constantly and no energy is required for pumping. In the current model, pumped-storage hydroelectricity exists only in the Baltic States, representing a power plant in Lithuania ([Kruonis Pumped Storage Hydroelectric Plant (KPSHP)](https://ignitisgamyba.lt/en/our-activities/electricity-generation/kruonis-pumped-storage-hydroelectric-plant-the-kpshp/4188)). To model this more precisely, two nodes should be added for the upper and lower reservoir as well as a unit for the pump.
+
+## Rolling
+
+The parameter [`roll_forward`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#roll_forward) (see `model_parameters.xlsx`) controls how much the optimization window rolls forward in a rolling horizon optimization. It might be interesting to compare different rolling durations and their errors (with respect to the full model duration) to reduce the required time for optimization.
+
