@@ -19,7 +19,7 @@ more parameters in `gen_technology.xlsx`.
 
 ## Investment Optimization
 
-Currently not implemented, but most necessary parameters can be found in `gen_technology.xlsx`. The [Spine Documentation](https://spine-project.github.io/SpineOpt.jl/latest/advanced_concepts/investment_optimization/) has nice explanations on how it works.
+Currently not implemented, but most necessary parameters can be found in `gen_technology.xlsx`. The [Spine Documentation](https://spine-project.github.io/SpineOpt.jl/latest/advanced_concepts/investment_optimization/) has good explanations on how it works.
 
 ## Working with Hydro
 
