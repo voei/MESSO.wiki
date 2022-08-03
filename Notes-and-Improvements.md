@@ -10,10 +10,16 @@ This page contains a few helpful notes as well as several approaches to improve 
 * Shut-down and start-up costs: 
 [`shut_down_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#shut_down_cost), 
 [`start_up_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#start_up_cost)
-* Renewable energy targets: [min_total_cumulated_unit_flow_to_node](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#min_total_cumulated_unit_flow_to_node) (see also [object groups](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/the_basics/#Introduction-to-groups-of-objects)) \
+* Renewable energy targets: [`min_total_cumulated_unit_flow_to_node`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#min_total_cumulated_unit_flow_to_node) (see also [object groups](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/the_basics/#Introduction-to-groups-of-objects)) \
 _Note:_ It’s currently not possible to implement renewable energy targets as a share of the demand, only as an absolute value (see [here](https://spine-project.github.io/SpineOpt.jl/latest/advanced_concepts/cumulated_flow_restrictions/#Limiting-the-cumulated-flow-of-a-unit-group-by-a-share-of-the-demand)).
+* Investment Optimization (more on that below): \
+[`unit_investment_cost`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#unit_investment_cost) (for new unit investments, annualised - use [EAC formula](https://gamma-opt.github.io/EnergySystemModeling.jl/dev/#:~:text=equivalent%20annual%20cost%20(EAC))), \
+[`unit_investment_lifetime`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#unit_investment_lifetime) (only as long as model duration, not the actual lifetime), \
+more parameters in `gen_technology.xlsx`.
 
 ## Investment Optimization
+
+Currently not implemented, but most necessary parameters can be found in `gen_technology.xlsx`. The [Spine Documentation](https://spine-project.github.io/SpineOpt.jl/latest/advanced_concepts/investment_optimization/) has nice explanations on how it works.
 
 ## Working with Hydro
 
